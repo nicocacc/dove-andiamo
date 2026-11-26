@@ -1,0 +1,10 @@
+Dove andiamo, Bea? - sito da mettere online gratis
+
+Con GitHub Pages:
+1. Su github.com crea un repository pubblico (es. dove-andiamo), senza file.
+2. Add file > Upload files: trascina TUTTI i file di questa cartella (anche .nojekyll), poi Commit.
+3. Settings > Pages > Build and deployment: Source "Deploy from a branch", Branch "main" e cartella "/ (root)", Save.
+4. Dopo un minuto il sito è su https://TUONOME.github.io/dove-andiamo/
+5. Sul telefono: apri il link, poi Condividi > Aggiungi alla schermata Home (iPhone) o menu > Aggiungi a schermata Home (Android).
+
+Per aggiornarlo basta ricaricare i file nuovi con Upload files: il telefono prende la versione nuova alla seconda apertura.
